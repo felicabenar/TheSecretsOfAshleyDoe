@@ -3091,6 +3091,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: SettingsPanel
       objectReference: {fileID: 0}
+    - target: {fileID: 684244176016195805, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1734360185448418226, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2062315194103411079, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3170,6 +3178,26 @@ PrefabInstance:
     - target: {fileID: 2062315194103411079, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3888927180570131364, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269022128885928189, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7300405006629315725, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8190074932833230298, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9179883954635744847, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

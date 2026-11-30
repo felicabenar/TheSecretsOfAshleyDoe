@@ -6,14 +6,14 @@ using UnityEngine.SceneManagement;
 
 public class UI : MonoBehaviour
 {
-    //panels/canvases on main menu (scene 1)
+    //panels/canvases on main menu (scene 0)
     [SerializeField] public GameObject settingsPanel;
     [SerializeField] public GameObject loadPanel;
     [SerializeField] public GameObject aboutPanel;
     [SerializeField] public GameObject quitConfirmationPanel;
     [SerializeField] private GameObject panelToHide;    //to assign ANY panel in inspector
 
-    //buttons on main menu (scene 1)
+    //buttons on main menu (scene 0)
     [SerializeField] Button startButton;
     [SerializeField] Button settinsButton;
     [SerializeField] Button closeSettinsButton;
@@ -21,6 +21,7 @@ public class UI : MonoBehaviour
     [SerializeField] Button closeLoadButton;
     [SerializeField] Button aboutButton;
     [SerializeField] Button closeAboutButton;
+    [SerializeField] Button backToMainMenuButton;
     [SerializeField] Button quitButton;           
     [SerializeField] Button confQuitButton;
     [SerializeField] Button denyQuitButton;
@@ -51,6 +52,16 @@ public class UI : MonoBehaviour
         if (aboutButton)
         {
             aboutPanel.SetActive(true);
+        }
+    }
+    public void BackToMainMenu()
+    {
+        if (backToMainMenuButton)
+        {
+            Time.timeScale = 1f;
+            AudioListener.pause = false;
+
+            SceneManager.LoadScene(0, LoadSceneMode.Single); //return to Main Menu scene (0)
         }
     }
     public void QuitConfirmation()
