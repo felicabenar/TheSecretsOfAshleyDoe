@@ -1029,6 +1029,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7681541907168634359, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -8347366165703759447, guid: c0134692af1bb70d6999f1ccd79a54dd, type: 3}
     - target: {fileID: 8190074932833230298, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1

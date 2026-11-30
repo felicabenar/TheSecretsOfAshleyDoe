@@ -835,6 +835,7 @@ MonoBehaviour:
   closeLoadButton: {fileID: 991521691}
   aboutButton: {fileID: 1216133741}
   closeAboutButton: {fileID: 924795673}
+  backToMainMenuButton: {fileID: 0}
   quitButton: {fileID: 866997207}
   confQuitButton: {fileID: 982783096}
   denyQuitButton: {fileID: 1769511421}
@@ -2979,6 +2980,7 @@ MonoBehaviour:
   closeLoadButton: {fileID: 0}
   aboutButton: {fileID: 0}
   closeAboutButton: {fileID: 0}
+  backToMainMenuButton: {fileID: 0}
   quitButton: {fileID: 0}
   confQuitButton: {fileID: 0}
   denyQuitButton: {fileID: 0}
