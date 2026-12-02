@@ -4,11 +4,12 @@ using UnityEngine;
 using UnityEngine.UI;
 using Yarn.Unity; 
 
+//THIS CODE WAS FIXED && CLEANED UP USING CHAT GPT
+
 public class BackShift : MonoBehaviour
 {
     [SerializeField] private Image backgroundImage;
     [SerializeField] private Sprite[] backgrounds;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
         backgroundImage.enabled = false;
