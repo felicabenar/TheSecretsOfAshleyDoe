@@ -246,6 +246,8 @@ DAN: And… Taxi's on the way. God, I'm tired. Tomorrow is going to be a great d
 DAN: Soon, I'll find you, Ashley, thanks to my new acquaintance. We could go home or stay here, anything you want. I just hope you're okay.
 <<back_shift BackgroundController 0>>   //black screen
 DAN: <i>You are, aren't you? </i>
+
+//<<back_shift BackgroundController 25>>   //END PANEL --- THANKS FOR PLAYING BETA
 ===
 
 // <<back_shift BackgroundController 24>>   //Sky Dreaming screen

@@ -1836,7 +1836,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &840692560
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3088,9 +3088,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   backgroundImage: {fileID: 840692561}
   backgrounds:
+  - {fileID: 6685834758159606166, guid: b0700dbd2e5fde8daa80217d2e641e4d, type: 3}
+  - {fileID: -9139564333181715469, guid: 318d74951c5886bb6b7a5c509781b9e5, type: 3}
+  - {fileID: 0}
+  - {fileID: -3631593992174368443, guid: 6dfb0f0bb601bb393978780fb1f1ec83, type: 3}
+  - {fileID: -4171653571250100432, guid: b91b74659083c6720be414f264409ea0, type: 3}
+  - {fileID: 2448404311841957310, guid: 2e49fa462f38ea45faa4fefe1703fcc4, type: 3}
+  - {fileID: 4777705806840516513, guid: bdece25c0e411d4e2a26620be96efdff, type: 3}
+  - {fileID: 4024361084433873515, guid: 9e7a94169b773a723bb80b2075479304, type: 3}
+  - {fileID: 4732604596648547369, guid: e7a17b20381c657c38f4f52fc92299ce, type: 3}
+  - {fileID: -2543243258518547574, guid: 7d5bc07d075dc3836ba00d110726471b, type: 3}
+  - {fileID: 7951111981851073732, guid: cad819b9d345d3e64b6fbde8860e8ef8, type: 3}
   - {fileID: 4500600226038746329, guid: 3e6eaf0907312c5e7a1998ca235ab1cd, type: 3}
-  - {fileID: 2410671940745902572, guid: 352c5176fa254a211b1b176374cd16da, type: 3}
+  - {fileID: -7107289786624714621, guid: 477b7ff88d8672958a9f3302c5fd02b2, type: 3}
+  - {fileID: -3134229954019175133, guid: 9f4db793a9812c6c3afe21ee88a7cc86, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2508121422562443591, guid: 4d0e3089553db1c14b8e42d485aa7058, type: 3}
   - {fileID: 6945557205525753710, guid: aa9f77f33c5896fc89650cc2fa5560e1, type: 3}
+  - {fileID: 5096398380539479968, guid: c6ff582021506c0c6b039caad1a14221, type: 3}
+  - {fileID: 3460025163455976627, guid: 9e9917e1d0152c71285c0a8f82d9531c, type: 3}
+  - {fileID: -5616886929806676126, guid: 63ae913516396565cb6c228adc2d395c, type: 3}
+  - {fileID: 0}
+  - {fileID: 2410671940745902572, guid: 352c5176fa254a211b1b176374cd16da, type: 3}
 --- !u!1 &1626363515
 GameObject:
   m_ObjectHideFlags: 0
