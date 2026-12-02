@@ -1,6 +1,7 @@
 {
 "version":3,
 "commands":[
+{"yarnName":"change_bg","definitionName":"global::BackgroundChange.ChangeBackground","fileName":"The Secrets of Ashley Doe/Assets/Scripts/BackgroundChange.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":20,"character":16},"end":{"line":20,"character":32}},"parameters":[{"name":"target","type":"instance","subtype":"BackgroundChange","isParamsArray":false},{"name":"index","isParamsArray":false,"type":"number"}]},
 {"yarnName":"dialogue_delay","definitionName":"global::DialogueDelayScript.DialogueDelay","fileName":"The Secrets of Ashley Doe/Assets/Scripts/DialogueDelayScript.cs","language":"csharp","async":true,"containsErrors":false,"errorCodes":["YS1001"],"location":{"start":{"line":6,"character":26},"end":{"line":6,"character":39}},"parameters":[]}
 ],
 "functions":[

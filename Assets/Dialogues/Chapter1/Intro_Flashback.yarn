@@ -3,7 +3,7 @@ color: orange
 position: -699,-224
 ---
 <<dialogue_delay>>
-// black screen
+<<change_bg 0>>
 RANDOM: “Shit, there's a fight!”
 <<jump Flashback>>
 ===
@@ -11,12 +11,12 @@ RANDOM: “Shit, there's a fight!”
 title: Flashback
 position: -459,-224
 ---
-/// background: flashback bloody hands
+<<change_bg 1>>
 DAN: <i>No, it wasn't me… I don't understand what happened. I didn't do anything wrong right?</i>
 RANDOM: “Somebody call the ambulance!”
 RANDOM: “Party's over, turn off that fucking music!”
 DAN: <i>I don't remember what happened. Why I don't remember anything?</i>
-/// bloody hands background abruptly changes to black screen
+<<change_bg BackgroundChange 0>>
 DAN: <b>“What have I done?”</b>
 <<jump Chapter1Load>>
 ===
@@ -26,23 +26,21 @@ color: orange
 position: -222,-225
 ---
 <<dialogue_delay>>
-/// black screen;  ani - clock, hour arrow turning from 00 to 01
+<<change_bg ObjectName 0>>
+<<chapter_card>>
 <<dialogue_delay>>
-Chapter 1  ///add chapter number & name as text in the middle, not a part of a dialogue
-Beginning
-
-17th of April, 2031
+<<hide_chapter_card>>
 <<jump Chapter1Start>>
 ===
 
 title: Chapter1Start
 position: 19,-221
 ---
-/// black screen
+<<change_bg ObjectName 0>>
 DAN: “It happened not too long ago, even though feels like centuries have passed.”
 DAN: “We had a good life, rented a nice place, and were planning to get married soon. I spent ages trying to find a perfect ring and kept asking my friends for advice.”
 DAN: “I was so nervous to ask, I don't remember the last time I felt so nauseous.”
 DAN: “But I got back to my senses and proposed, and she said yes. She was smiling and crying from happiness after regaining her composure, and so did I. I've never felt happier in my life while putting a ring on her finger and kissing her.”
 DAN: “And then, soon after, Ashley went missing.” 
-/// Dan in an airport
+<<change_bg ObjectName 2>>
 ===

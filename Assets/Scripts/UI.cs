@@ -11,6 +11,7 @@ public class UI : MonoBehaviour
     [SerializeField] public GameObject loadPanel;
     [SerializeField] public GameObject aboutPanel;
     [SerializeField] public GameObject quitConfirmationPanel;
+    [SerializeField] public GameObject backToMainPanel;
     [SerializeField] private GameObject panelToHide;    //to assign ANY panel in inspector
 
     //buttons on main menu (scene 0)
@@ -22,6 +23,8 @@ public class UI : MonoBehaviour
     [SerializeField] Button aboutButton;
     [SerializeField] Button closeAboutButton;
     [SerializeField] Button backToMainMenuButton;
+    [SerializeField] Button confBackToMainButton;
+    [SerializeField] Button denyBackToMainButton;
     [SerializeField] Button quitButton;           
     [SerializeField] Button confQuitButton;
     [SerializeField] Button denyQuitButton;
@@ -57,6 +60,13 @@ public class UI : MonoBehaviour
     public void BackToMainMenu()
     {
         if (backToMainMenuButton)
+        {
+            backToMainPanel.SetActive(true);   
+        }
+    }
+    public void YesBack()
+    {
+        if (confBackToMainButton)
         {
             Time.timeScale = 1f;
             AudioListener.pause = false;
