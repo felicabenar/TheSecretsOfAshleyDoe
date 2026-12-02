@@ -3,7 +3,7 @@ color: orange
 position: -699,-224
 ---
 <<dialogue_delay>>
-<<change_bg 0>>
+<<back_shift BackgroundController 0>>
 RANDOM: “Shit, there's a fight!”
 <<jump Flashback>>
 ===
@@ -11,12 +11,12 @@ RANDOM: “Shit, there's a fight!”
 title: Flashback
 position: -459,-224
 ---
-<<change_bg 1>>
 DAN: <i>No, it wasn't me… I don't understand what happened. I didn't do anything wrong right?</i>
+<<back_shift BackgroundController 1>>
 RANDOM: “Somebody call the ambulance!”
 RANDOM: “Party's over, turn off that fucking music!”
 DAN: <i>I don't remember what happened. Why I don't remember anything?</i>
-<<change_bg BackgroundChange 0>>
+<<back_shift BackgroundController 0>>
 DAN: <b>“What have I done?”</b>
 <<jump Chapter1Load>>
 ===
