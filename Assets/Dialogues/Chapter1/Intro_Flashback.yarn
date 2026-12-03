@@ -16,11 +16,13 @@ position: -459,-224
 ---
 DAN: <i>No, it wasn't me… I don't understand what happened. I didn't do anything wrong right?</i>
 <<back_shift BackgroundController 1>>   //bloody hands flashback
-
+<<flicker_background BackgroundController 0.1 0.5>>
+<<shake_background BackgroundController 0.1 15>>
 RANDOM: “Somebody call the ambulance!”
 RANDOM: “Party's over, turn off that fucking music!”
 DAN: <i>I don't remember what happened. Why I don't remember anything?</i>
 <<back_shift BackgroundController 0>>   //black screen
+<<stop_background_effects BackgroundController true>>
 
 DAN: <b>“What have I done?”</b>
 <<jump Chapter1Load>>
