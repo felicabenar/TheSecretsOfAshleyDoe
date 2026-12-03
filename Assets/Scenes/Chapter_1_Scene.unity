@@ -955,6 +955,11 @@ MonoBehaviour:
   inactiveBrightness: 0.7
   speakerScale: 1.03
   highlightSpeed: 8
+  breathingAmount: 0.008
+  breathingSpeed: 0.25
+  breathingTransitionSpeed: 4
+  silhouetteDuration: 0.8
+  silhouetteColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!4 &543766666
 Transform:
   m_ObjectHideFlags: 0

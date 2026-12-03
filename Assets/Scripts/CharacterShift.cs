@@ -25,6 +25,16 @@ public class CharacterShift : MonoBehaviour
         [System.NonSerialized] public string position = "auto";
         [System.NonSerialized] public Vector2 targetPosition;
         [System.NonSerialized] public Vector2 targetSize;
+
+        // Breathing animation.
+        [System.NonSerialized] public bool breathing = true;
+        [System.NonSerialized] public float breathPhase;
+        [System.NonSerialized] public float breathTime;
+        [System.NonSerialized] public float breathWeight;
+
+        // Silhouette animation.
+        [System.NonSerialized] public bool isSilhouette;
+        [System.NonSerialized] public float silhouetteBlend;
     }
 
     [Header("Characters")]
@@ -59,6 +69,25 @@ public class CharacterShift : MonoBehaviour
 
     [SerializeField]
     private float highlightSpeed = 8f;
+
+    [Header("Breathing Animation")]
+
+    [SerializeField, Range(0f, 0.04f)]
+    private float breathingAmount = 0.008f;
+
+    [SerializeField, Range(0.1f, 0.6f)]
+    private float breathingSpeed = 0.25f;
+
+    [SerializeField, Min(0.01f)]
+    private float breathingTransitionSpeed = 4f;
+
+    [Header("Silhouette Animation")]
+
+    [SerializeField, Min(0.01f)]
+    private float silhouetteDuration = 0.8f;
+
+    [SerializeField]
+    private Color silhouetteColor = Color.black;
 
     private List<Character> activeCharacters = new();
     private Character currentSpeaker;
@@ -116,6 +145,17 @@ public class CharacterShift : MonoBehaviour
             previousRect.offsetMax = Vector2.zero;
 
             character.previousImage = previous;
+
+            // Give every character a unique breathing phase.
+            character.breathPhase =
+                Random.Range(0f, Mathf.PI * 2f);
+
+            character.breathTime = 0f;
+            character.breathWeight = 0f;
+
+            // Characters start without silhouettes.
+            character.isSilhouette = false;
+            character.silhouetteBlend = 0f;
         }
     }
 
@@ -273,6 +313,42 @@ public class CharacterShift : MonoBehaviour
 
         character.position = position;
     }
+
+    // ENABLE OR DISABLE BREATHING
+
+    [YarnCommand("character_breathing")]
+    public void CharacterBreathing(
+        string characterName, bool enabled)
+        {
+        Character character = FindCharacter(characterName);
+
+        if (character == null)
+            return;
+
+        character.breathing = enabled;
+        }
+
+
+    // ENABLE OR DISABLE SILHOUETTE
+
+    [YarnCommand("character_silhouette")]
+    public void CharacterSilhouette(
+        string characterName, bool enabled)
+        {
+        Character character = FindCharacter(characterName);
+
+        if (character == null)
+            return;
+
+        character.isSilhouette = enabled;
+
+        // Apply immediately if the character is hidden.
+        if (character.opacity <= 0f)
+        {
+            character.silhouetteBlend =
+                enabled ? 1f : 0f;
+        }
+        }
 
     // FIND CHARACTER
 
@@ -496,10 +572,32 @@ public class CharacterShift : MonoBehaviour
                 targetScale,
                 highlightT);
 
+            // SUBTLE BREATHING ANIMATION
+
+            character.breathTime +=
+                dt * breathingSpeed * Mathf.PI * 2f;
+
+            // Smoothly enable or disable breathing.
+            character.breathWeight = Mathf.MoveTowards(
+                character.breathWeight,
+                character.breathing ? 1f : 0f,
+                dt * breathingTransitionSpeed);
+
+            // Calculate the breathing movement.
+            float breath = Mathf.Sin(
+                character.breathTime + character.breathPhase)
+                * breathingAmount
+                * character.breathWeight;
+
+            // Combine breathing with speaker enlargement.
+            float scaleX = character.currentScale *
+                        (1f + breath * 0.35f);
+
+            float scaleY = character.currentScale *
+                        (1f + breath);
+
             rect.localScale = new Vector3(
-                character.currentScale,
-                character.currentScale,
-                1f);
+                scaleX, scaleY, 1f);
 
             // Emotion crossfade.
             character.emotionBlend = Mathf.MoveTowards(
@@ -507,12 +605,34 @@ public class CharacterShift : MonoBehaviour
                 1f,
                 dt / emotionDuration);
 
+            // SILHOUETTE TRANSITION
+
+            character.silhouetteBlend = Mathf.MoveTowards(
+                character.silhouetteBlend,
+                character.isSilhouette ? 1f : 0f,
+                dt / silhouetteDuration);
+
+            // Original colour with speaker highlighting.
             float b = character.brightness;
 
-            image.color = new Color(b, b, b, 1f);
+            Color normalColor = new Color(b, b, b, 1f);
 
+            // Blend between normal colour and silhouette.
+            Color finalColor = Color.Lerp(
+                normalColor,
+                silhouetteColor,
+                character.silhouetteBlend);
+
+            finalColor.a = 1f;
+
+            // Apply colour to the current emotion.
+            image.color = finalColor;
+
+            // Apply the same colour to the previous emotion.
             character.previousImage.color = new Color(
-                b, b, b,
+                finalColor.r,
+                finalColor.g,
+                finalColor.b,
                 1f - character.emotionBlend);
 
             if (character.emotionBlend >= 1f)
