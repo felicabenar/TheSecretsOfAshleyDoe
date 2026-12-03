@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 59ca06a9b44d1e7e1ae10aa12cd93e3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4133709774168713418
+    second: Dan_Normal_0
+  - first:
+      213: -7984751303912343659
+    second: Dan_Normal_1
+  - first:
+      213: -6894294200169312325
+    second: Dan_Normal_2
+  - first:
+      213: 4123606986323440627
+    second: Dan_Normal_3
+  - first:
+      213: -5470456777167289499
+    second: Dan_Normal_4
+  - first:
+      213: 3564688689606962397
+    second: Dan_Normal_5
+  - first:
+      213: -2630390559240730090
+    second: Dan_Normal_6
+  - first:
+      213: -4091340148992316513
+    second: Dan_Normal_7
+  - first:
+      213: 6217214566305547165
+    second: Dan_Normal_8
+  - first:
+      213: -4611254789975145605
+    second: Dan_Normal_9
+  - first:
+      213: 3817032460511112022
+    second: Dan_Normal_10
+  - first:
+      213: -1966125964753502932
+    second: Dan_Normal_11
+  - first:
+      213: 2084722177621892787
+    second: Dan_Normal_12
+  - first:
+      213: 4834860836126276952
+    second: Dan_Normal_13
+  - first:
+      213: 2917413913179068624
+    second: Dan_Normal_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 10
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dan_Normal_0
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 739
+        height: 1340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6371d1a9cdc12a6c0800000000000000
+      internalID: -4133709774168713418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 818
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597b77e7ef6703190800000000000000
+      internalID: -7984751303912343659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 707
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf4fd5d3fb8250a0800000000000000
+      internalID: -6894294200169312325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 520
+        width: 18
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3b02dc4bef93930800000000000000
+      internalID: 4123606986323440627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 327
+        width: 38
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563c0dd7b880514b0800000000000000
+      internalID: -5470456777167289499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 373
+        width: 19
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc20e60a71587130800000000000000
+      internalID: 3564688689606962397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 368
+        width: 10
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a4ae709b9fe7bd0800000000000000
+      internalID: -2630390559240730090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 320
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9be404bfc3a837c0800000000000000
+      internalID: -4091340148992316513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 211
+        width: 31
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93c60535bbf74650800000000000000
+      internalID: 6217214566305547165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 134
+        width: 26
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7386b233388100c0800000000000000
+      internalID: -4611254789975145605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 136
+        width: 8
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b66e0acc2d8f430800000000000000
+      internalID: 3817032460511112022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 90
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2df13f1adae6b4e0800000000000000
+      internalID: -1966125964753502932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_12
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 0
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be188476cb6eec10800000000000000
+      internalID: 2084722177621892787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 23
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d31c37050e81340800000000000000
+      internalID: 4834860836126276952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dan_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 0
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d812d53f7cbc7820800000000000000
+      internalID: 2917413913179068624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dan_Normal_0: -4133709774168713418
+      Dan_Normal_1: -7984751303912343659
+      Dan_Normal_10: 3817032460511112022
+      Dan_Normal_11: -1966125964753502932
+      Dan_Normal_12: 2084722177621892787
+      Dan_Normal_13: 4834860836126276952
+      Dan_Normal_14: 2917413913179068624
+      Dan_Normal_2: -6894294200169312325
+      Dan_Normal_3: 4123606986323440627
+      Dan_Normal_4: -5470456777167289499
+      Dan_Normal_5: 3564688689606962397
+      Dan_Normal_6: -2630390559240730090
+      Dan_Normal_7: -4091340148992316513
+      Dan_Normal_8: 6217214566305547165
+      Dan_Normal_9: -4611254789975145605
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

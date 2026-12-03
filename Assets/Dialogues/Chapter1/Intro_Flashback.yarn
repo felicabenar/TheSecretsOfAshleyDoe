@@ -3,6 +3,9 @@ color: orange
 position: -699,-224
 ---
 <<dialogue_delay>>
+<<back_shift BackgroundController 27>> // TRIGGER WARNING 
+
+<<dialogue_delay>>
 <<back_shift BackgroundController 0>>  //black screen
 RANDOM: “Shit, there's a fight!”
 <<jump Flashback>>
@@ -26,13 +29,12 @@ color: orange
 position: -222,-225
 ---
 <<dialogue_delay>>
-<<back_shift BackgroundController 0>>   //black screen
-<<chapter_card>>
-Chapter 1 
-Beginning
-17th of April, 2031
+
+<<back_shift BackgroundController 26>>   //bINTRO SCREEN Chapter 1 Name Time Location
+//Chapter 1   Beginning   17th of April, 2031
+
 <<dialogue_delay>>
-<<hide_chapter_card>>   //chapter num && title 
+
 <<jump Chapter1Start>>
 ===
 
@@ -67,6 +69,7 @@ DAN: “England.”
 DAN: “There were so many places I cannot even remember all of them, but maybe that's because not all of them left her stunned.” 
 <<back_shift BackgroundController 10>>   //Glasgow street screen
 DAN: “And now that I'm at the end of the list, I finally came to Scotland.” 
+
 DAN: “I don't even know where to start, since she loves it here the most. Half of her diary is about Scotland alone and all the road trips she took even before we met. I guess she truly fell in love with it.” 
 DAN: “I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for long, and I still haven't figured where do I rent a car.” 
 DAN: “Not even two days into my arrival I already made a friend, who actually invited me to a party. Not like I can relax now that I'm so close to finding Ashley, but if I can get to know more people and the area, it can be beneficial for my search.” 
