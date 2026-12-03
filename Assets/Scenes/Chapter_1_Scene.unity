@@ -928,10 +928,10 @@ MonoBehaviour:
   - characterName: Dan
     characterImage: {fileID: 2030409954}
     emotions:
-    - {fileID: -4133709774168713418, guid: 59ca06a9b44d1e7e1ae10aa12cd93e3e, type: 3}
-    - {fileID: -12370023130591302, guid: f21887c776142d59aa21f9f86938d607, type: 3}
-    - {fileID: -1642388484791168700, guid: 7abfa1cb0bd4b70e7a62110496d64890, type: 3}
-    - {fileID: 5284918247137500181, guid: d386822650fb4085cba8de19d42582bb, type: 3}
+    - {fileID: 21300000, guid: 59ca06a9b44d1e7e1ae10aa12cd93e3e, type: 3}
+    - {fileID: 21300000, guid: f21887c776142d59aa21f9f86938d607, type: 3}
+    - {fileID: 21300000, guid: 7abfa1cb0bd4b70e7a62110496d64890, type: 3}
+    - {fileID: 21300000, guid: d386822650fb4085cba8de19d42582bb, type: 3}
   - characterName: Max
     characterImage: {fileID: 1956125005}
     emotions:
@@ -941,12 +941,20 @@ MonoBehaviour:
   - characterName: Eline
     characterImage: {fileID: 737820237}
     emotions:
+    - {fileID: 21300000, guid: d195ea474c71bb8c9972c8f6b9938a4a, type: 3}
     - {fileID: 0}
     - {fileID: 0}
+    - {fileID: 21300000, guid: 2aaf8c2a80cddd2b5a5936cb3d702e95, type: 3}
     - {fileID: 0}
   moveSpeed: 8
-  characterHeight: 0.95
-  characterWidth: 0.9
+  characterHeight: 1
+  characterWidth: 1
+  fadeDuration: 0.25
+  emotionDuration: 0.2
+  slideDistance: 80
+  inactiveBrightness: 0.7
+  speakerScale: 1.03
+  highlightSpeed: 8
 --- !u!4 &543766666
 Transform:
   m_ObjectHideFlags: 0
@@ -4157,7 +4165,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 7abfa1cb0bd4b70e7a62110496d64890, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

@@ -30,15 +30,15 @@ position: -222,-225
 ---
 <<dialogue_delay>>
 
-<<back_shift BackgroundController 26>>   //bINTRO SCREEN Chapter 1 Name Time Location
+<<back_shift BackgroundController 26>>   //INTRO SCREEN Chapter 1 Name Time Location
 //Chapter 1   Beginning   17th of April, 2031
 
 <<dialogue_delay>>
 
-<<jump Chapter1Start>>
+<<jump Chapter1StartFlashback>>
 ===
 
-title: Chapter1Start
+title: Chapter1StartFlashback
 position: 19,-221
 ---
 <<back_shift BackgroundController 0>>   //black screen
@@ -69,29 +69,41 @@ DAN: “England.”
 DAN: “There were so many places I cannot even remember all of them, but maybe that's because not all of them left her stunned.” 
 <<back_shift BackgroundController 10>>   //Glasgow street screen
 DAN: “And now that I'm at the end of the list, I finally came to Scotland.” 
-
+<<show_character CharacterController Dan 0>> //Dan neutral
+<<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: “I don't even know where to start, since she loves it here the most. Half of her diary is about Scotland alone and all the road trips she took even before we met. I guess she truly fell in love with it.” 
 DAN: “I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for long, and I still haven't figured where do I rent a car.” 
 DAN: “Not even two days into my arrival I already made a friend, who actually invited me to a party. Not like I can relax now that I'm so close to finding Ashley, but if I can get to know more people and the area, it can be beneficial for my search.” 
+<<jump InGlasgowParty>>
+===
+
+title: InGlasgowParty
+---
 <<back_shift BackgroundController 11>>   //Glasgow Parking Lot screen
+//<<hide_character CharacterController Dan>> //hide Dan
 DAN: <i>The guy sent me a location and instructions. 43 St Mungo, 7th floor, and a 'y'll know a place when ya see it, but don't talk to old mad cunt lad. she's a cunt' text. I wonder if that guy is always drunk.</i>
 DAN: <i>Looks like it's here. Damn, I regret agreeing to this now. It's a stranger I knew for less than a day, I risk wasting my time on some crap if I can even get out of this alive.</i>
 DAN: <i>Alright, I'll just say hello and ask about the area, maybe it'll give me a clear start for a road trip. Worst case I just turn around and never come back here.</i>
+<<hide_character CharacterController Dan>> //hide Dan
 <<back_shift BackgroundController 12>>   //Hallway 1 screen
 DAN: “I'll be fine, I can always make an excuse and book myself an uber, right?” 
 <<back_shift BackgroundController 13>>   //Lift inside screen
 DAN: <i>I'm positive it will be useful; I just need to ask the right questions. Right, floor 7.</i>
 DAN: <i>It's the best outfit I could find, I think I bought it when I visited in Italy. Hopefully I didn't over-do my make up, I don't want to stand out too much.</i>
 <<back_shift BackgroundController 12>>   //Hallways 1 screen
+<<show_character CharacterController Dan 0>> //Dan neutral
+<<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: <i>I can already hear the music, finding a flat won't be an issue then.</i>
 DAN: 73... And the door is slightly open. <i> Poor neighbours, I'd move out after a second party like this.</i>
 <<back_shift BackgroundController 14>>   //Livingroom Overview screen
 DAN: <i>Wow, that's a lot of people here. And they're all drunk.</i>
 <<back_shift BackgroundController 15>>   //Livingroom for NPCs, View of Kitchen
-//MAX appears
+<<show_character CharacterController Max 0>> //Max neutral
 MAX: “Hey mate, I haven't seen you before. Enjoying the party?” 
+<<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: “Hey, yeah I guess.” 
 MAX: “You guess? Sounds like a no to me. Who invited you by the way?” 
+<<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: “Um, the homeowner? He came up to me on the street and started talking and then invited to a party.” 
 DAN: <i>Crap, I cannot even remember the guy's name, I'm in trouble.</i>
 MAX: “Ah yeah, Chris can be quite intimidating, but he's a chill friendly pal! Have you spoken to anybody here?” 
@@ -102,58 +114,80 @@ MAX: “No way man! Well, you already made yourself a friend then. I'm Max.”
 //CHARACTER SHIFT --- MAX'S FACE BECOMES CLEAR
 DAN: “I'm Dan, nice to meet you.” 
 MAX: “Anyways, you can always find me, I'm not leaving any time soon. Also, before I forget, don't enter the bedroom right across the entrance. Chris is probably asleep there now. Enjoy the party!” 
-//MAX leaves DAN alone
+<<hide_character CharacterController Max>> //hide Max
 DAN: <i>Great, I spoke to someone, but it seemed pretty useless.</i>
 DAN: <i>This music drives me crazy. I wonder if I can have a peaceful moment somewhere, like kitchen.</i>
+<<hide_character CharacterController Dan>> //hide Dan
+<<jump KitchenMiniParty>>
+===
+
+title: KitchenMiniParty
+---
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
-//DAN enters the kitchen
+<<show_character CharacterController Dan 0>> //Dan neutral
+<<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: “Hey, am I interrupting?” 
-//ELINE turns around; EMOTION: NORMAL
+<<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
+<<focus_character CharacterController Eline>>  
 ELINE: “Not at all. Care for a smoke?” 
+<<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: <i>Even though people seem friendly, I don't want to accept anything from a strager.</i>
 DAN: “No, thanks.” 
 ELINE: “No worries.” 
 <<back_shift BackgroundController 19>>   //Windowsill Smoking Hand screen
-ELINE: “Hiding from a party huh?” 
+<<hide_all_characters CharacterController true>> //hide ALL
+ELINE: “Hiding from a party huh?”
 DAN: “That music is killing me. What about yourself?” 
 ELINE: “Same here. Didn't even want to be here in the first place.” 
-DAN: “That makes the two of us.” 
+DAN: “That makes the two of us.”
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
+<<show_character CharacterController Dan 0>> //Dan neutral
 ELINE: “Did someone bully you into coming here?” 
 DAN: <i>Damn, I still can't remember the guy's name.</i>
 DAN: “The homeowner invited me, even though we've just met on the street. Is he always like that?” 
 ELINE: “Hah, sounds like him, aye. Are you at least enjoying it here?” 
 DAN: “Well, it seems okay. I spoke to Max, he seems quite nice.” 
-//ELINE froze; EMOTION: SHOCKED
-//MAX comes into the KITCHEN; EMOTION: NORMAL
+<<show_character CharacterController Eline 2>> //Eline shocked
+<<show_character CharacterController Max 0>> //Max neutral
 MAX: “Oh hey Dan, came for a smoke?” 
-//MAX EMOTION: ANGRY
+<<show_character CharacterController Max 2>> //Max angry
 MAX: “Looks like you met our quiet one. Careful. She's a mean one.” 
-//ELINE’s still frozen, SHOCKED
-DAN: “She seems nice.” 
+DAN: “She seems nice.”
 MAX: “Only seems.” 
 //MAX turns to ELINE
 MAX: “One word, <i>now.</i>” 
+<<show_character CharacterController Dan 2>> //Dan amused
 DAN: “Ha-ha. Sounds really serious.” 
 //MAX && ELINE still look serious/angry
+<<show_character CharacterController Dan 1>> //Dan sad
 DAN: <i>Fuck, that was a stupid joke.</i>
-//ELINE puts cigarette down and disappears
+<<hide_all_characters CharacterController true>> //hide ALL
 <<back_shift BackgroundController 22>>   //Kitchen Fridge Eline && Max fighting screen
 //two NPC strangers come in the kitchen && block the view of MAX && ELINE, but it's still visible that he holds her angrily by arm
-DAN: <i>Crap, I can barely hear anything behind this noise.</i>
 ELINE: “…What rights do you… I'm not a…” 
+<<show_character CharacterController Dan 0>> //Dan neutral
+DAN: <i>Crap, I can barely hear anything behind this noise.</i>
+<<hide_character CharacterController Dan>> //hide Dan
 MAX: “Ha, you think… And he'd be okay with that… Sure… Fucking fanny…” 
 ELINE: “…Shut yer… Piss off Max…” 
 MAX: “…Aye… Such a fag… Tell him…” 
 ELINE: “…Fine!.. Now back away… Later… You absolute…” 
-//NPCs leave && MAX lots go of ELINE; she immediately jumps back away
+//NPCs leave && MAX lets go of ELINE; she immediately jumps back away
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
-//MAX is about to leave
+<<show_character CharacterController Dan 0>> //Dan neutral
+<<show_character CharacterController Max 2>> //Max angry
+<<show_character CharacterController Eline 0>> //Eline neutral
 MAX: “Well, thanks for a chat. And you…” 
-//MAX turns to DAN; MAX EMOTION: AMUSED
+<<show_character CharacterController Max 1>> //Max amused
 MAX: “Enjoy the party. The most drunk pals are already leaving, so soon it'll quiet down.” 
-//MAX leaves the kitchen
-//ELINE comes back
+<<hide_character CharacterController Max>> //hide Max
+<<hide_all_characters CharacterController true>> //hide ALL
+<<jump ElineFight>>
+===
+
+title: ElineFight
+---
 <<back_shift BackgroundController 18>>   //Windowsill Ashtray screen
 DAN: “Are you alright? That conversation seemed pretty intense.” 
 <<back_shift BackgroundController 19>>   //Windowsill Smoking Hand screen
@@ -161,25 +195,36 @@ ELINE: “Yeah I'm okay, it was nothing.”
 DAN: <i>She seems upset.</i>
 DAN: “You don't seem to. It looked as if he was threatening you.” 
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<show_character CharacterController Dan 2>> //Dan sad
+<<show_character CharacterController Eline 3>> //Eline neutral smoking
 ELINE: “It's literally nothing. He might look aggressive with his height and a face, but he's cool.” 
 DAN: “But he also called you names, didn't he? I don't know what fag means, but I assume it's something bad.” 
-//ELINE laughed, EMOTION: AMUSED
+<<show_character CharacterController Eline 4>> //Eline amused smoking
 ELINE: “You got it wrong, he was just asking for a smoke. Let me educate you mate, fag means cigarette here aye? Told you it's nothing.” 
 DAN: "Fine." 
+<<show_character CharacterController Dan 3>> //Dan angry
 DAN: <i>I might be a fool, but I don't think 'fanny' also means cigarette like she says. I should just drop it.</i>
+<<jump AshleyDoe>>
+===
+
+title: AshleyDoe
+---
 <<back_shift BackgroundController 20>>   //Windowsill Ashtray Full screen
-//ELINE EMOTION: NORMAL
+<<hide_all_characters CharacterController true>> //hide ALL
 ELINE: “So, Dan, remind me again what brought you here.” 
 DAN: “To this random party full of drunk people?” 
 ELINE: “Silly, I mean to Scotland.” 
 DAN: <i>Again?</i>
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<show_character CharacterController Dan 0>> //Dan neutral
+<<show_character CharacterController Eline 3>> //Eline neutral smoking
 DAN: “Well, I'm here on kind of a mission. Right now, I need to rent a car and go on a road trip.” 
 ELINE: “Oh that's lovely. Any particular reason?” 
 DAN: “My fiancé loves Scotland and she went on multiple road trips here. I just need to figure out which one do I start with.” 
 ELINE: “And where's the girl now?” 
 DAN: “…” 
 DAN: “She disappeared without a trace.” 
+<<show_character CharacterController Eline 0>> //Eline neutral
 DAN: “I'm trying to find her in her favourite places. I already visited almost all the countries she visited.” 
 ELINE: “And Scotland is the last one left?” 
 DAN: “Exactly.”
@@ -188,32 +233,44 @@ DAN: “Exactly.”
 ELINE: “Tell me more, maybe I could help you.” 
 DAN: “How?” 
 ELINE: “Well, I've been here for long, I love road trips, and I can guide you through any of those, just give me a name.” 
-//DAN huffed; EMOTION: AMUSED
+<<show_character CharacterController Dan 2>> //Dan amused
 DAN: “Fine. What's NC500?” 
 ELINE: “Oh, that's a beautiful one! North Coast 500, a scenic drive through coasts and mountains. Basically a long drive in a circle.” 
-//DAN EMOTION: NORMAL
+<<show_character CharacterController Dan 0>> //Dan neutral
 DAN: <i>That's an actual thing? I though it was some kind of an area code.</i>
 ELINE: “I can see by the look on your face that you have never heard of it. Where did you find out about it?” 
+<<show_character CharacterController Eline 1>> //Eline amused
 DAN: “My fiancé wrote about it in her diary.” 
 ELINE: “Invading you loved one's privacy?” 
 DAN: “Well, it's rather an adventure book than a diary. She was writing about nature, history, culture, and random interactions with strangers. Nothing too personal, even though I wish she did write more about her feelings.” 
+<<show_character CharacterController Eline 0>> //Eline neutral
 ELINE: “What's her name? I don't think you mentioned.” 
 DAN: “Ashley. Ashley Doe.” 
-//ELINE EMOTION: SHOCKED
-//ELINE EMOTION: NORMAL
+<<show_character CharacterController Eline 2>> //Eline shocked
+
+<<show_character CharacterController Eline 0>> //Eline neutral
 ELINE: “Ashley. Lovely name. Got her picture?” 
 DAN: <i>That's a bit weird, but she seems the nicest out of all people I met so far, and she's eager to help too.</i>
 DAN: “Yeah, give me a second.” 
+<<hide_all_characters CharacterController true>> //hide ALL
 <<back_shift BackgroundController 21>>   //Picture of Ash on a phone 
 ELINE: “She's beautiful…” 
 DAN: “I know.”
 <<back_shift BackgroundController 17>>   //Kitchen Dark (NIGHT SKY, STARS) screen
+<<show_character CharacterController Dan 0>> //Dan neutral
 DAN: “She's nice too. And she loves me just like I do her. That's why I know she wouldn't just disappear without a word, something must have happened.” 
+<<jump TheAgreement>>
+===
+
+title: TheAgreement
+---
+<<show_character CharacterController Eline 0>> //Eline neutral
 ELINE: “I'll help you find her. We'll need to read though the diary together or you can write down all places she mentioned, so I don't read anything too personal.” 
 DAN: “Thank you. But why do you even want to help me? You don't know me.” 
 ELINE: “I'm bored. And like I said, I love road trips and have a car. I can take you somewhere.” 
 DAN: “I don't even know where to start…” 
 <<back_shift BackgroundController 23>>   //Eline Angle
+<<hide_all_characters CharacterController true>> //hide ALL
 ELINE: “Then I'll take you anywhere, just point anywhere in the diary. Deal?” 
 DAN: “…” 
 DAN: <i>I don't want to go on a pointless drive, but I also haven't researched a single place from a diary. Eline could be a great help.</i>
@@ -225,32 +282,41 @@ DAN: “No, no, I mean tomorrow, or any time that suits you actually.”
 ELINE: “Well, we should look through some places first. After all, there's a lot of destinations we can go to, let's narrow it down tomorrow.” 
 DAN: “Deal. Where shall we meet?” 
 <<back_shift BackgroundController 17>>   //Kitchen Dark (NIGHT SKY, STARS) screen
+<<show_character CharacterController Eline 0>> //Eline neutral
+<<show_character CharacterController Dan 0>> //Dan neutral
 ELINE: “Somewhere private. Where are you staying at?” 
 DAN: “A hotel in City Centre, I can send you the address.” 
 ELINE: “Pass me your phone.”  
 //Dan gives Eline his phone
 ELINE: “Here, you've got my number now. Contact anytime. And depending on our research, we'll see if we can get going tomorrow or a few days later.” 
 DAN: “Sounds good to me.” 
-//SAME BACKGROUND BUT ONLY DAN AS A CHARACTER
+<<hide_character CharacterController Eline>> //hide Eline
 DAN: <i>Wow, this party wasn't a waste of time then. Now I have a travel buddy with a car too.</i>
 DAN: <i>I feel tired, but I don't want to end the night yet.</i>
 DAN: <i>I'm enjoying Eline's company, I can stay for a bit longer.</i>
-//ELINE REAPPEARS
+<<jump SlowExit>>
+===
+
+title: SlowExit
+---
+<<show_character CharacterController Eline 0>> //Eline neutral
 ELINE: “Alright, it's time for me to go. It's pretty late.” 
 DAN: “Oh, do you want me to take you home or get you a taxi?” 
 ELINE: "I'm okay thanks. I still need to exchange a quick word with a few people. But I'll see you tomorrow if you don't change your mind?“ 
 DAN: “I won't. Thank you for helping me.” 
 ELINE: “Didn't help yet. Okay then, text me if you need. See you.” 
 DAN: “See you too, goodnight.” 
+<<hide_character CharacterController Eline>> //hide Eline
 DAN: <i>I should get going too.</i>
 //DAN LEAVES
 <<back_shift BackgroundController 11>>   //Glasgow Parking Lot screen
 DAN: And… Taxi's on the way. God, I'm tired. Tomorrow is going to be a great day, but now all I want is to sleep as much as I can.
 DAN: Soon, I'll find you, Ashley, thanks to my new acquaintance. We could go home or stay here, anything you want. I just hope you're okay.
+<<hide_all_characters CharacterController true>> //hide ALL
 <<back_shift BackgroundController 0>>   //black screen
 DAN: <i>You are, aren't you? </i>
-
 //<<back_shift BackgroundController 25>>   //END PANEL --- THANKS FOR PLAYING BETA
+
 ===
 
 // <<back_shift BackgroundController 24>>   //Sky Dreaming screen
