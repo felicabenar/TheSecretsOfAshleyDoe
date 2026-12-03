@@ -16,10 +16,12 @@ position: -459,-224
 ---
 DAN: <i>No, it wasn't me… I don't understand what happened. I didn't do anything wrong right?</i>
 <<back_shift BackgroundController 1>>   //bloody hands flashback
+
 RANDOM: “Somebody call the ambulance!”
 RANDOM: “Party's over, turn off that fucking music!”
 DAN: <i>I don't remember what happened. Why I don't remember anything?</i>
 <<back_shift BackgroundController 0>>   //black screen
+
 DAN: <b>“What have I done?”</b>
 <<jump Chapter1Load>>
 ===
@@ -42,38 +44,40 @@ title: Chapter1StartFlashback
 position: 19,-221
 ---
 <<back_shift BackgroundController 0>>   //black screen
-DAN: “It happened not too long ago, even though feels like centuries have passed.”
-DAN: “We had a good life, rented a nice place, and were planning to get married soon. I spent ages trying to find a perfect ring and kept asking my friends for advice.”
-DAN: “I was so nervous to ask, I don't remember the last time I felt so nauseous.”
-DAN: “But I got back to my senses and proposed, and she said yes. She was smiling and crying from happiness after regaining her composure, and so did I. I've never felt happier in my life while putting a ring on her finger and kissing her.”
-DAN: “And then, soon after, Ashley went missing.” 
+DAN: It happened not too long ago, even though feels like centuries have passed.
+DAN: We had a good life, rented a nice place, and were planning to get married soon. I spent ages trying to find a perfect ring and kept asking my friends for advice.
+DAN: I was so nervous to ask, I don't remember the last time I felt so nauseous.
+DAN: But I got back to my senses and proposed, and she said yes. She was smiling and crying from happiness after regaining her composure, and so did I. I've never felt happier in my life while putting a ring on her finger and kissing her.
+DAN: And then, soon after, Ashley went missing.
+<<hide_background BackgroundController true>>
 <<back_shift BackgroundController 2>>   //airport screen
-DAN: “Police was useless as usual, providing no information on her whereabouts. So I went on a trip to find her, alone.”  
-<<back_shift BackgroundController 3>>   //Dan in an airport
-DAN: “I set off almost immediately. No one else supported my decision and even tried to talk me out of it, but I cannot just forget the love of my life when she could be in danger somewhere out there, completely on her own.” 
-DAN: “I've been searching everywhere for the past 2 years, knowing that eventually I'll find her, I just have to keep looking.” 
-DAN: “Before going on this trip, I found Ashley's diary, where she wrote about her adventures around the world. She told me about some of her favourite places before, some I discovered from her notes, and visited all of them.” 
+DAN: Police was useless as usual, providing no information on her whereabouts. So I went on a trip to find her, alone.
+DAN: I set off almost immediately. No one else supported my decision and even tried to talk me out of it, but I cannot just forget the love of my life when she could be in danger somewhere out there, completely on her own.
+<<hide_background BackgroundController true>>
+<<back_shift BackgroundController 3>>   //Plain in an airport
+DAN: I've been searching everywhere for the past 2 years, knowing that eventually I'll find her, I just have to keep looking.
+DAN: Before going on this trip, I found Ashley's diary, where she wrote about her adventures around the world. She told me about some of her favourite places before, some I discovered from her notes, and visited all of them.
 <<back_shift BackgroundController 4>>   //Italy screen
-DAN: “I went to Italy, best espresso according to her picky taste.” 
+DAN: I went to Italy, best espresso according to her picky taste.
 <<back_shift BackgroundController 5>>   //Tenerife screen
-DAN: “Tenerife, she visited so many times.” 
+DAN: Tenerife, she visited so many times.
 <<back_shift BackgroundController 6>>   //Norway screen
-DAN: “Norway.” 
+DAN: Norway.
 <<back_shift BackgroundController 7>>   //Portugal screen
-DAN: “Portugal.” 
+DAN: Portugal.
 <<back_shift BackgroundController 8>>   //Hungary screen
-DAN: “Hungary.” 
+DAN: Hungary.
 <<back_shift BackgroundController 9>>   //England screen
-DAN: “England.” 
+DAN: England.
 <<back_shift BackgroundController 0>>   //black screen
-DAN: “There were so many places I cannot even remember all of them, but maybe that's because not all of them left her stunned.” 
+DAN: There were so many places I cannot even remember all of them, but maybe that's because not all of them left her stunned.
 <<back_shift BackgroundController 10>>   //Glasgow street screen
-DAN: “And now that I'm at the end of the list, I finally came to Scotland.” 
+DAN: And now that I'm at the end of the list, I finally came to Scotland.
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Dan>>  //highlight Dan to show him talking
-DAN: “I don't even know where to start, since she loves it here the most. Half of her diary is about Scotland alone and all the road trips she took even before we met. I guess she truly fell in love with it.” 
-DAN: “I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for long, and I still haven't figured where do I rent a car.” 
-DAN: “Not even two days into my arrival I already made a friend, who actually invited me to a party. Not like I can relax now that I'm so close to finding Ashley, but if I can get to know more people and the area, it can be beneficial for my search.” 
+DAN: I don't even know where to start, since she loves it here the most. Half of her diary is about Scotland alone and all the road trips she took even before we met. I guess she truly fell in love with it.
+DAN: I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for long, and I still haven't figured where do I rent a car.
+DAN: Not even two days into my arrival I already made a friend, who actually invited me to a party. Not like I can relax now that I'm so close to finding Ashley, but if I can get to know more people and the area, it can be beneficial for my search.
 <<jump InGlasgowParty>>
 ===
 
@@ -94,11 +98,12 @@ DAN: <i>It's the best outfit I could find, I think I bought it when I visited in
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: <i>I can already hear the music, finding a flat won't be an issue then.</i>
-DAN: 73... And the door is slightly open. <i> Poor neighbours, I'd move out after a second party like this.</i>
+DAN: "73... And the door is slightly open." <i> Poor neighbours, I'd move out after a second party like this.</i>
 <<back_shift BackgroundController 14>>   //Livingroom Overview screen
 DAN: <i>Wow, that's a lot of people here. And they're all drunk.</i>
 <<back_shift BackgroundController 15>>   //Livingroom for NPCs, View of Kitchen
 <<show_character CharacterController Max 0>> //Max neutral
+<<character_silhouette CharacterController Max true>>
 MAX: “Hey mate, I haven't seen you before. Enjoying the party?” 
 <<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: “Hey, yeah I guess.” 
@@ -111,6 +116,7 @@ DAN: “You're actually the first person I'm talking to. I'm not the most confid
 MAX: “Aye that's cool mate. So, I assume you're not local then?” 
 DAN: “No, it's my first time in Scotland. I arrived just a few days ago actually.” 
 MAX: “No way man! Well, you already made yourself a friend then. I'm Max.” 
+<<character_silhouette CharacterController Max false>>
 //CHARACTER SHIFT --- MAX'S FACE BECOMES CLEAR
 DAN: “I'm Dan, nice to meet you.” 
 MAX: “Anyways, you can always find me, I'm not leaving any time soon. Also, before I forget, don't enter the bedroom right across the entrance. Chris is probably asleep there now. Enjoy the party!” 
@@ -127,12 +133,14 @@ title: KitchenMiniParty
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: “Hey, am I interrupting?” 
+<<character_silhouette CharacterController Eline true>>
 <<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
 <<focus_character CharacterController Eline>>  
 ELINE: “Not at all. Care for a smoke?” 
 <<focus_character CharacterController Dan>>  //highlight Dan to show him talking
 DAN: <i>Even though people seem friendly, I don't want to accept anything from a strager.</i>
 DAN: “No, thanks.” 
+<<focus_character CharacterController Eline>>  
 ELINE: “No worries.” 
 <<back_shift BackgroundController 19>>   //Windowsill Smoking Hand screen
 <<hide_all_characters CharacterController true>> //hide ALL
@@ -141,18 +149,23 @@ DAN: “That music is killing me. What about yourself?”
 ELINE: “Same here. Didn't even want to be here in the first place.” 
 DAN: “That makes the two of us.”
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
-<<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
 <<show_character CharacterController Dan 0>> //Dan neutral
+<<character_silhouette CharacterController Eline true>>
+<<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
+<<focus_character CharacterController Eline>>  
 ELINE: “Did someone bully you into coming here?” 
 DAN: <i>Damn, I still can't remember the guy's name.</i>
 DAN: “The homeowner invited me, even though we've just met on the street. Is he always like that?” 
+<<focus_character CharacterController Eline>>  
 ELINE: “Hah, sounds like him, aye. Are you at least enjoying it here?” 
 DAN: “Well, it seems okay. I spoke to Max, he seems quite nice.” 
+<<character_silhouette CharacterController Eline true>>
 <<show_character CharacterController Eline 2>> //Eline shocked
 <<show_character CharacterController Max 0>> //Max neutral
 MAX: “Oh hey Dan, came for a smoke?” 
 <<show_character CharacterController Max 2>> //Max angry
 MAX: “Looks like you met our quiet one. Careful. She's a mean one.” 
+<<character_silhouette CharacterController Eline false>>
 DAN: “She seems nice.”
 MAX: “Only seems.” 
 //MAX turns to ELINE
@@ -197,9 +210,11 @@ DAN: “You don't seem to. It looked as if he was threatening you.”
 <<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
 <<show_character CharacterController Dan 2>> //Dan sad
 <<show_character CharacterController Eline 3>> //Eline neutral smoking
+<<focus_character CharacterController Eline>>  
 ELINE: “It's literally nothing. He might look aggressive with his height and a face, but he's cool.” 
 DAN: “But he also called you names, didn't he? I don't know what fag means, but I assume it's something bad.” 
 <<show_character CharacterController Eline 4>> //Eline amused smoking
+<<focus_character CharacterController Eline>>  
 ELINE: “You got it wrong, he was just asking for a smoke. Let me educate you mate, fag means cigarette here aye? Told you it's nothing.” 
 DAN: "Fine." 
 <<show_character CharacterController Dan 3>> //Dan angry
@@ -269,8 +284,8 @@ ELINE: “I'll help you find her. We'll need to read though the diary together o
 DAN: “Thank you. But why do you even want to help me? You don't know me.” 
 ELINE: “I'm bored. And like I said, I love road trips and have a car. I can take you somewhere.” 
 DAN: “I don't even know where to start…” 
-<<back_shift BackgroundController 23>>   //Eline Angle
 <<hide_all_characters CharacterController true>> //hide ALL
+<<back_shift BackgroundController 23>>   //Eline Angle
 ELINE: “Then I'll take you anywhere, just point anywhere in the diary. Deal?” 
 DAN: “…” 
 DAN: <i>I don't want to go on a pointless drive, but I also haven't researched a single place from a diary. Eline could be a great help.</i>
@@ -282,8 +297,8 @@ DAN: “No, no, I mean tomorrow, or any time that suits you actually.”
 ELINE: “Well, we should look through some places first. After all, there's a lot of destinations we can go to, let's narrow it down tomorrow.” 
 DAN: “Deal. Where shall we meet?” 
 <<back_shift BackgroundController 17>>   //Kitchen Dark (NIGHT SKY, STARS) screen
-<<show_character CharacterController Eline 0>> //Eline neutral
 <<show_character CharacterController Dan 0>> //Dan neutral
+<<show_character CharacterController Eline 0>> //Eline neutral
 ELINE: “Somewhere private. Where are you staying at?” 
 DAN: “A hotel in City Centre, I can send you the address.” 
 ELINE: “Pass me your phone.”  
