@@ -4,7 +4,7 @@ position: -699,-224
 ---
 <<dialogue_delay>>
 <<back_shift BackgroundController 27>> // TRIGGER WARNING 
-<<flicker_background BackgroundController 5 0.1>>
+<<flicker_background BackgroundController 10 0.1>>
 <<dialogue_delay>>
 <<dialogue_delay>>
 
