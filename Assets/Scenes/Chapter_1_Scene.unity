@@ -1004,10 +1004,10 @@ MonoBehaviour:
   - characterName: Dan
     characterImage: {fileID: 2030409954}
     emotions:
-    - {fileID: 21300000, guid: 59ca06a9b44d1e7e1ae10aa12cd93e3e, type: 3}
-    - {fileID: 21300000, guid: f21887c776142d59aa21f9f86938d607, type: 3}
-    - {fileID: 21300000, guid: 7abfa1cb0bd4b70e7a62110496d64890, type: 3}
-    - {fileID: 21300000, guid: d386822650fb4085cba8de19d42582bb, type: 3}
+    - {fileID: 21300000, guid: 92500e4e4667c20498f45df0d2eb197a, type: 3}
+    - {fileID: 21300000, guid: bbe2cb34effe00060bf4e05ca61e44fe, type: 3}
+    - {fileID: 21300000, guid: 3b232b93539a9f8e1ba796a6aee9ccc9, type: 3}
+    - {fileID: 21300000, guid: a60034436d7b6d11fafff40320c0c88c, type: 3}
   - characterName: Max
     characterImage: {fileID: 1956125005}
     emotions:
@@ -1017,13 +1017,14 @@ MonoBehaviour:
   - characterName: Eline
     characterImage: {fileID: 737820237}
     emotions:
-    - {fileID: 21300000, guid: d195ea474c71bb8c9972c8f6b9938a4a, type: 3}
+    - {fileID: 21300000, guid: 6d3fdc3604c6d3129aedc738c6c50ff6, type: 3}
     - {fileID: 0}
     - {fileID: 0}
-    - {fileID: 21300000, guid: 2aaf8c2a80cddd2b5a5936cb3d702e95, type: 3}
+    - {fileID: 21300000, guid: 7014fa36e5e7a39a68674dcccc04a212, type: 3}
+    - {fileID: 0}
     - {fileID: 0}
   moveSpeed: 8
-  characterHeight: 1
+  characterHeight: 0.9
   characterWidth: 1
   fadeDuration: 0.25
   emotionDuration: 0.2
@@ -1031,8 +1032,8 @@ MonoBehaviour:
   inactiveBrightness: 0.7
   speakerScale: 1.03
   highlightSpeed: 8
-  breathingAmount: 0.008
-  breathingSpeed: 0.2
+  breathingAmount: 0.004
+  breathingSpeed: 0.15
   breathingTransitionSpeed: 4
   silhouetteDuration: 0.8
   silhouetteColor: {r: 0, g: 0, b: 0, a: 1}
