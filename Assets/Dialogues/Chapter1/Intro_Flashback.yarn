@@ -466,8 +466,12 @@ DAN: <i>You are, aren't you? </i>
 DAN: <i>Please tell me you're still alive...</i>
 <<dialogue_delay>>
 <<flicker_background BackgroundController 2 0.2>>
-<<back_shift BackgroundController 25>>   //END PANEL --- THANKS FOR PLAYING BETA
-Thank you for playing beta version of "Secrets of Ashley Doe". I hope you enjoyed it. Let me know what do you think, your feedback matters <3
+<<hide_background BackgroundController true>>
+THE END
+//<<back_shift BackgroundController 25>>   //END PANEL --- THANKS FOR PLAYING BETA
+//Thank you for playing beta version of "Secrets of Ashley Doe". I hope you enjoyed it. Let me know what do you think, your feedback matters <3
+<<end_game EndGameManager true>>
+<<stop>>
 ===
 
 // <<back_shift BackgroundController 24>>   //Sky Dreaming screen
