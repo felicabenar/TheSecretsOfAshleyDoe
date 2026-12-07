@@ -55,15 +55,15 @@ position: 19,-221
 ---
 <<back_shift BackgroundController 0>>   //black screen
 DAN: It happened not too long ago, even though sometimes it feels like decades have passed.
-DAN: We had a good life, rented a nice place, and were planning to get married soon. I spent ages trying to find a perfect ring, and even more asking my friends for advice.
-DAN: I was so nervous when it came to asking her <i>the</i> question, I don't remember the last time I felt so nauseous. Probably when I had an actual food poisoning.
+DAN: We had a good life, rented a nice place, and were planning to get married soon. I spent ages trying to find a perfect ring and even more asking my friends for advice.
+DAN: I was so nervous when it came to asking her <i>the</i> question, I don't remember the last time I felt so nauseous. Probably when I had actual food poisoning.
 DAN: Cause what if she said no? There were no reasons for that, but I was still scared of losing her.
 DAN: But I pulled it together and proposed, and she said <i>"yes"</i>. She was smiling and crying from happiness after regaining her composure, and so did I. 
 DAN: I've never felt happier in my life while putting a ring on her finger and kissing her, tasting salt on her lips.
 DAN: And then, soon after, Ashley went missing.
 <<flicker_background BackgroundController 0.5 0.1>>
 <<back_shift BackgroundController 2>>   //airport screen
-DAN: Police was as useless as usual, providing no information on her whereabouts. So I went on a trip to find her. 
+DAN: Police were as useless as usual, providing no information on her whereabouts. So, I went on a trip to find her. 
 DAN: I set off almost immediately. No one else supported my decision and even tried to talk me out of it, but how could I?
 DAN: I can't just forget the love of my life when she could be in danger somewhere out there, completely on her own, probably sad and exhausted. 
 <<back_shift BackgroundController 3>>   //Plane in an airport
@@ -73,7 +73,7 @@ DAN: She told me about some of those places, but some I discovered from the note
 <<back_shift BackgroundController 4>>   //Italy screen
 DAN: I went to Italy, best espresso according to her picky taste.
 <<back_shift BackgroundController 5>>   //Tenerife screen
-DAN: Tenerife, she visited so many times since childhood.
+DAN: Tenerife, she has visited so many times since childhood.
 <<back_shift BackgroundController 6>>   //Norway screen
 DAN: Norway, freezing cold.
 <<back_shift BackgroundController 7>>   //Portugal screen
@@ -90,9 +90,9 @@ DAN: And now that I'm at the end of the list, I finally came to Scotland.
 DAN: I don't even know where to start, since she loves it here the most. Half of her diary is about Scotland alone and all the road trips she took even before we met. I guess she truly fell in love with it.
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Dan>>  //highlight DAN talking
-DAN: I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for long, and I still haven't figured where do I rent a car.
-DAN: And shockingly, not even two days into my arrival, I already made a friend, who actually invited me to a party. 
-DAN: Not like I can relax now that I'm so close to finding Ashley, but if I can get to know more people and the area, it can be beneficial for my search. They might advice me where to start.
+DAN: I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for a long time, and I still haven't figured where do I rent a car.
+DAN: And shockingly, not even two days after my arrival, I already made a friend who actually invited me to a party. 
+DAN: Not like I can relax now that I'm so close to finding Ashley, but if I can get to know more people and the area, it can be beneficial for my search. They might advise me where to start.
 <<hide_character CharacterController Dan>> //hide Dan
 <<jump InGlasgowParty>>
 ===
@@ -141,7 +141,7 @@ MAX: Who invited ye?”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Um, the homeowner? He came up to me on the street, started talking and then invited to some party.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
-DAN: <i>Crap, I cannot even remember the guy's name, I'm in trouble.</i>
+DAN: <i>Crap, I cannot even remember the guy's name. I'm in trouble.</i>
 <<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: “Aye ah know, Chris can be intimidating, but he's chill, aye. Have you spoken to other pals here?” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -283,9 +283,9 @@ DAN: “But he also called you names, didn't he? I don't know what 'fag' and 'la
 <<show_character CharacterController Eline 4>> //Eline amused smoking
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “Hah, yer a funny pal. Let me educate you, aye?"
-ELINE: "Lassie is for girls, and the other means cigarette. People don't use it often and neither should you. Told you it's nothing.” 
+ELINE: "Lassie is for girls, and the other means cigarette. People don't use it often, and neither should you. Told you it's nothing.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
-DAN: "But why did he use it then? He looks too young to speak old English. And the way he said it sounded agressive." 
+DAN: "But why did he use it then? He looks too young to speak old English. And the way he said it sounded aggressive." 
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “He's just an asshole, alright? Drop it man."
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -337,7 +337,7 @@ ELINE: "And lastly, having a company is always nice."
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Fine. Tell me, what's NC 500?” 
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
-ELINE: “Oh, that's a beautiful one! North Coast 500, a scenic roadtrip along the coastline. Basically a long drive to see where Scotland ends. Or begins.” 
+ELINE: “Oh, that's a beautiful one! North Coast 500, a scenic road trip along the coastline. Basically a long drive to see where Scotland ends. Or begins.” 
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: <i>That's an actual thing? I though it was some kind of area code.</i>
@@ -350,7 +350,7 @@ DAN: “My fiancé wrote about it in her diary.”
 ELINE: “Invading your loved one's privacy?” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Well, it's rather a travel or adventure book than a diary."
-DAN: "She was writing about all places she visited, and keeping a small thing from it as a memory, like a plane ticket or a cafe receipt."
+DAN: "She was writing about all places she visited and keeping a small thing from it as a memory, like a plane ticket or a cafe receipt."
 DAN: "There was other stuff too. Like her praising nature, history, culture, and random interactions with people. Nothing too personal, even though I wish she did write more about her feelings.” 
 <<show_character CharacterController Eline 0>> //Eline neutral
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
@@ -422,7 +422,7 @@ DAN: "Wow, slow down..."
 <<show_character CharacterController Eline 1>> //Eline amused
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: "<i>Dumbass.</i>"
-ELINE: "It's for us to actually focus on a research instead of worrying about people around us."
+ELINE: "It's for us to actually focus on research instead of worrying about people around us."
 ELINE: "Loud talking can annoy pals in a cafe or a library, you know."
 <<show_character CharacterController Eline 0>> //Eline neutral
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -449,7 +449,7 @@ ELINE: “Alright, it's time for me to go. It's pretty late.”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Oh, I was just thinking that too. Will you be okay getting back home?” 
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
-ELINE: "I'm okay, thanks. I still need to exchange a quick word with a few people. But I'll see you tomorrow if you don't change your mind.“ 
+ELINE: "I'm okay, thanks. I still need to exchange a quick word with a few people. But I'll see you tomorrow if you don't change your mind.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “I won't. Thank you for helping me.” 
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
