@@ -43,7 +43,7 @@ position: -222,-225
 ---
 <<dialogue_delay>>
 <<back_shift BackgroundController 26>>   //INTRO SCREEN Chapter 1 Name Time Location
-<<flicker_background BackgroundController 1 0.1>>
+<<flicker_background BackgroundController 2 0.1>>
 <<dialogue_delay>>
 17th of April, 2031
 
@@ -145,6 +145,7 @@ DAN: <i>Crap, I cannot even remember the guy's name. I'm in trouble.</i>
 <<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: “Aye ah know, Chris can be intimidating, but he's chill, aye. Have you spoken to other pals here?” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
+DAN: <i>Pals? I guess he means people.</i>
 DAN: “You're actually the first person I'm talking to. I'm not the most confident guy, you know.”
 <<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: “Aye that's cool mate. Yer not local then?” 
@@ -161,7 +162,7 @@ MAX: "Oi, before I forget, dinnae enter the bedroom. Chris is probably greened o
 <<hide_character CharacterController Max>> //hide Max
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: <i>Great, I spoke to someone.</i>
-DAN: <i>Don't know what is 'greened out' though, but maybe it's better to stay that way.</i>
+DAN: <i>Don't know what is 'greened out', but maybe it's better to stay that way.</i>
 <<dialogue_delay>>
 DAN: <i>This music is so loud. I wonder if I can have a peaceful moment somewhere, like in the kitchen.</i>
 <<hide_character CharacterController Dan>> //hide Dan
@@ -209,17 +210,20 @@ MAX: “Oi hiya Dan, came for a wee smoke?”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: "Actually no, but..."
 <<show_character CharacterController Max 1>> //Max amused
+<<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: "Should know better that the kitchen is always a..."
 <<flicker_background BackgroundController 0.8 0.2>>
 <<show_character CharacterController Max 2>> //Max angry
+MAX: "..."
 MAX: “Looks like you met the quiet lassie. Careful. She's mean.” 
 <<character_silhouette CharacterController Eline false>>
 <<focus_character CharacterController Dan>>  //highlight DAN talking
+DAN: <i>Lassie?</i>
 DAN: “She seems nice to me.”
 <<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: “Only seems.” 
 //MAX turns to ELINE
-<<focus_character CharacterController Eline>>  //highlight ELINE to show MAX talking to her
+//<<focus_character CharacterController Eline>>  //highlight ELINE to show MAX talking to her
 MAX: “Eline, a wee word, <i>now.</i>” 
 <<show_character CharacterController Dan 2>> //Dan amused
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -241,9 +245,11 @@ ELINE: "...I will..." //"Oh yeah? I will say it, and you better pray it's only h
 MAX: "...and ye?.." //"Hah, funny. And what about you? You gonna admit everything and you will take responsibility too?"
 ELINE: "...re. I ... see why not... problem." //"Sure. I really don't see why not and how is that going to be a problem"
 <<flicker_background BackgroundController 1 0.2>>
-MAX: “Ha, ye think… he'd be ... with that… Sure… ye fanny…” //"Ha, you think anybody would like that? And he'd be completely fine with that trash. Sure thing, ye fucking fanny"
+MAX: “Ha, ye think… he'd be ... with that… Sure… ye fann-” //"Ha, you think anybody would like that? And he'd be completely fine with that trash. Sure thing, ye fucking fanny"
 ELINE: “…Shut yer… junkie... Piss off Max…” //"Shut yer mouth you junkie. Just piss off Max. What is he even doing here?"
-MAX: “…Aye… Such ... ye fag… Tell me why dinnae ye…” //"Aye. Such a bittersweet story you've got you fag. Tell me why didn't you tell what happened to everyone? You only want to blame me"
+MAX: “…Aye… Such ... ye fa-" //"Aye. Such a bittersweet story you've got you f*g. 
+ELINE: "Careful, you-"  //"Careful, you absolute homophobic shit."
+MAX: "Tell me why dinnae ye…” //Tell me why didn't you tell what happened to everyone? You only want to blame me"
 ELINE: "...Stop." //"Stop. Just stop already, it's in the past. Why HE'S here?"
 MAX: "...truth then... and I'll be ... one laughing... Do ye understand?" //"Yeah, past. He's looking for her. And I'll tell him the truth and then we'll see how he takes it. And I'll be the one laughing when your fag's fault will be proven. So you better play along and pretend to be friends. Do you understand?"
 <<flicker_background BackgroundController 1 0.1>>
@@ -255,7 +261,7 @@ ELINE: “…Fine!.. Twat. Now fuck off… Later… Ye absolute…” //"Fine! T
 <<show_character CharacterController Max 2>> //Max angry
 <<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: “Well, thanks for a chat. And ye…” 
-<<focus_character CharacterController Dan>>  //highlight DAN to indicate MAX talking to him
+//<<focus_character CharacterController Dan>>  //highlight DAN to indicate MAX talking to him
 <<show_character CharacterController Max 1>> //Max amused
 <<focus_character CharacterController Max>>  //highlight MAX talking
 MAX: “Enjoy the party. The most drunk pals are leaving, so it'll quiet down soon aye.” 
@@ -279,19 +285,20 @@ DAN: “You don't seem to be okay. It looked as if he was threatening you.”
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “It's literally nothing. He might look aggressive with that face of his, but he's cool.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
-DAN: “But he also called you names, didn't he? I don't know what 'fag' and 'lassie' mean, but I assume it's something bad.” 
+DAN: “But he also called you names, didn't he? I don't know what 'fogg' and 'lassy' mean, but I assume it's something bad.” 
 <<show_character CharacterController Eline 4>> //Eline amused smoking
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “Hah, yer a funny pal. Let me educate you, aye?"
-ELINE: "Lassie is for girls, and the other means cigarette. People don't use it often, and neither should you. Told you it's nothing.” 
+ELINE: "Lassie, like LASS-ee, is for girls, and the other means cigarette. People don't use it often, and neither should you. Told you it's nothing.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
-DAN: "But why did he use it then? He looks too young to speak old English. And the way he said it sounded aggressive." 
+DAN: "But why did he use it then? And the way he said it sounded aggressive." 
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
+<<show_character CharacterController Eline 3>> //Eline neutral smoking
 ELINE: “He's just an asshole, alright? Drop it man."
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: "Okay, okay. Sorry." 
 <<show_character CharacterController Dan 3>> //Dan angry
-DAN: <i>I might be a fool, but I also heard them say 'fanny' and 'junkie', and I don't think these also mean something nice like she claims.</i>
+DAN: <i>I might be a fool, but I also heard them say 'twat' and 'junkie', and I don't think these also mean something nice like she claims.</i>
 DAN: <i>Maybe I should just drop it.</i>
 <<hide_all_characters CharacterController true>> //hide ALL
 <<jump AshleyDoe>>
@@ -324,7 +331,7 @@ ELINE: “And Scotland is the last one?”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Exactly.”
 //Silence fell upon then as the time passed
-<<back_shift BackgroundController 16>>   //Kitchen Light
+<<back_shift BackgroundController 17>>   //Kitchen dark
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “Tell me more, maybe I could help you.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -459,7 +466,9 @@ ELINE: "Okay, text me if you need anything. And dedicate some time to pick at le
 DAN: “See you, goodnight.” 
 <<hide_character CharacterController Eline>> //hide Eline
 DAN: <i>Okay, I can go back to hotel now.</i>
+<<hide_all_characters CharacterController true>> //hide ALL
 <<back_shift BackgroundController 15>>   //Livingroom for NPCs, View of Kitchen
+<<show_character CharacterController Dan 0>> //Dan neutral
 DAN: <i>I need to read through the diary again and put bookmarks where Ashley wrote about Scotland.</i>
 DAN: <i>That will make it easier for us to read later, pick a route, and...</i>
 <<dialogue_delay>>
