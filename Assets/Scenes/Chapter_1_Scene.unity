@@ -1139,11 +1139,11 @@ MonoBehaviour:
     characterImage: {fileID: 737820237}
     emotions:
     - {fileID: 21300000, guid: 6d3fdc3604c6d3129aedc738c6c50ff6, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
+    - {fileID: 21300000, guid: 1ff2206bda120c64d869a65aa9220289, type: 3}
+    - {fileID: 21300000, guid: 9137f53363c93e94d8c402892421f153, type: 3}
     - {fileID: 21300000, guid: 7014fa36e5e7a39a68674dcccc04a212, type: 3}
-    - {fileID: 0}
-    - {fileID: 0}
+    - {fileID: 21300000, guid: 41b3b5b036fc62c4c9dc0a0b772ae045, type: 3}
+    - {fileID: 21300000, guid: 8a06cef6d5943024ba7093e2c32e5da6, type: 3}
   moveSpeed: 8
   characterHeight: 0.9
   characterWidth: 1
@@ -7322,6 +7322,8 @@ MonoBehaviour:
     particleObject: {fileID: 2011566193}
     activeBackgrounds:
     - {fileID: 5002347634451151159, guid: 72aa1501dccaa4ccbb89c2a4dba465b3, type: 3}
+    - {fileID: 21300000, guid: 261fa51bb369bcb42bad08e7fb1e83b2, type: 3}
+    - {fileID: 21300000, guid: 7a1466df98bd5c34c881eb23a183753f, type: 3}
   - effectName: Rain
     particleObject: {fileID: 1428502529}
     activeBackgrounds:
@@ -8325,7 +8327,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.000030517578}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1559465551
@@ -8608,18 +8610,18 @@ MonoBehaviour:
   - {fileID: 4500600226038746329, guid: 3e6eaf0907312c5e7a1998ca235ab1cd, type: 3}
   - {fileID: -6635882783048006708, guid: da0ad47b3fd11d5e38c3aa6f757d71fe, type: 3}
   - {fileID: 8094212890443761044, guid: 0da45853617f6d85ba69f3ff47b43cea, type: 3}
-  - {fileID: 21300000, guid: 698e3dec8976a6818b3cc05c43080826, type: 3}
-  - {fileID: 21300000, guid: 698e3dec8976a6818b3cc05c43080826, type: 3}
-  - {fileID: 21300000, guid: 698e3dec8976a6818b3cc05c43080826, type: 3}
-  - {fileID: 21300000, guid: 698e3dec8976a6818b3cc05c43080826, type: 3}
+  - {fileID: 0}
+  - {fileID: 21300000, guid: d117a13425c771c4b9136f3d0831a211, type: 3}
+  - {fileID: 21300000, guid: 7a1466df98bd5c34c881eb23a183753f, type: 3}
+  - {fileID: 21300000, guid: 30b7abd0584ca4a40b581bc79b043bbd, type: 3}
   - {fileID: 843939083347011673, guid: 75125885075da22f4b5faa436093bb08, type: 3}
   - {fileID: 2560480020707820960, guid: fdf3541f2d5f0655f9da4063051de2f6, type: 3}
   - {fileID: -2812719932326837469, guid: ce828045dc2939639b0b1cbc84f2fdd4, type: 3}
   - {fileID: -7332103859905943675, guid: 9e36401982231541eaeef8437578ee2c, type: 3}
   - {fileID: -5616886929806676126, guid: 63ae913516396565cb6c228adc2d395c, type: 3}
-  - {fileID: 21300000, guid: 698e3dec8976a6818b3cc05c43080826, type: 3}
+  - {fileID: 21300000, guid: 261fa51bb369bcb42bad08e7fb1e83b2, type: 3}
   - {fileID: 5002347634451151159, guid: 72aa1501dccaa4ccbb89c2a4dba465b3, type: 3}
-  - {fileID: 21300000, guid: 698e3dec8976a6818b3cc05c43080826, type: 3}
+  - {fileID: 0}
   - {fileID: -6741849280028294824, guid: 52bc27a497ad456eaadee431734e6792, type: 3}
   - {fileID: -9148989445452124148, guid: fd92185f402a645bbbc2701d03d3ecf4, type: 3}
   fadeDuration: 0.4

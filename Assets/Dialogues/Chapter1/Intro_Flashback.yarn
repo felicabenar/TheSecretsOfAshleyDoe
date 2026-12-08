@@ -120,11 +120,11 @@ DAN: <i>It's the best outfit I have. Hopefully I don't stand out too much...</i>
 DAN: <i>I can already hear the music, finding a flat won't be an issue then.</i>
 DAN: "73... And the door is open." <i> Poor neighbours, I'd move out after a second party like this.</i>
 <<hide_character CharacterController Dan>> //hide Dan
-<<back_shift BackgroundController 14>>   //Livingroom Overview screen
+<<back_shift BackgroundController 15>>   //Livingroom Overview screen
 <<show_character CharacterController Dan 0>> //Dan neutral
 DAN: <i>Wow, that's a lot of people here. And they're all drunk.</i>
-<<hide_character CharacterController Dan>> //hide Dan
-<<back_shift BackgroundController 15>>   //Livingroom for NPCs, View of Kitchen
+//<<hide_character CharacterController Dan>> //hide Dan
+//<<back_shift BackgroundController 15>>   //Livingroom for NPCs, View of Kitchen
 <<show_character CharacterController Max 0>> //Max neutral
 <<character_silhouette CharacterController Max true>>
 <<show_character CharacterController Dan 0>> //Dan neutral
@@ -170,7 +170,7 @@ DAN: <i>This music is so loud. I wonder if I can have a peaceful moment somewher
 
 title: KitchenMiniParty
 ---
-<<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<back_shift BackgroundController 17>>   //Kitchen Dark
 DAN: “Hey, am I interrupting?” 
 <<character_silhouette CharacterController Eline true>> 
 <<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
@@ -188,7 +188,7 @@ ELINE: “Hiding from a party, aye?”
 DAN: “That music is killing me. What about you?” 
 ELINE: “Same. Didn't even want to be here in the first place.” 
 DAN: “That makes the two of us.”
-<<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<back_shift BackgroundController 17>>   //Kitchen Dark
 <<character_silhouette CharacterController Eline true>>
 <<show_character CharacterController Eline 3>> //Eline neutral smoking (arm up)
 <<show_character CharacterController Dan 0>> //Dan neutral
@@ -249,7 +249,7 @@ MAX: "...truth then... and I'll be ... one laughing... Do ye understand?" //"Yea
 <<flicker_background BackgroundController 1 0.1>>
 ELINE: “…Fine!.. Twat. Now fuck off… Later… Ye absolute…” //"Fine! Twat. Now fuck off. I'll play along. Talk later. You absolute fucking moron"
 //NPCs leave && MAX lets go of ELINE; she immediately jumps back away
-<<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<back_shift BackgroundController 17>>   //Kitchen Dark
 <<show_character CharacterController Eline 0>> //Eline neutral
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<show_character CharacterController Max 2>> //Max angry
@@ -273,7 +273,7 @@ ELINE: “Aye. 'Twas nothing.”
 DAN: "..."
 DAN: <i>She looks upset though.</i>
 DAN: “You don't seem to be okay. It looked as if he was threatening you.” 
-<<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<back_shift BackgroundController 17>>   //Kitchen Dark
 <<show_character CharacterController Eline 3>> //Eline neutral smoking
 <<show_character CharacterController Dan 2>> //Dan sad
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
@@ -304,7 +304,7 @@ ELINE: “So, Dan, remind me again what brought you here.”
 DAN: “To this random party full of drunk people?” 
 ELINE: “Silly, I mean to Scotland.” 
 DAN: <i>Again?</i>
-<<back_shift BackgroundController 16>>   //Kitchen Light (RAIN) screen
+<<back_shift BackgroundController 17>>   //Kitchen Dark
 <<show_character CharacterController Eline 3>> //Eline neutral smoking
 <<show_character CharacterController Dan 0>> //Dan neutral
 DAN: “Well, I'm here on kind of a mission. Right now, I need to rent a car and go on a road trip.” 
@@ -324,7 +324,7 @@ ELINE: “And Scotland is the last one?”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Exactly.”
 //Silence fell upon then as the time passed
-<<back_shift BackgroundController 17>>   //Kitchen Dark (NIGHT SKY, STARS) screen
+<<back_shift BackgroundController 16>>   //Kitchen Light
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “Tell me more, maybe I could help you.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -381,7 +381,7 @@ title: TheAgreement
 ---
 ELINE: “I'll help you. I need to read though the diary though."
 ELINE: "Or you can write down all places she mentioned, so I don't see something too personal.”
-<<back_shift BackgroundController 17>>   //Kitchen Dark (NIGHT SKY, STARS) screen
+<<back_shift BackgroundController 16>>   //Kitchen Light
 <<show_character CharacterController Eline 0>> //Eline neutral
 <<show_character CharacterController Dan 2>> //Dan amused
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -412,7 +412,7 @@ DAN: “God, no. I mean tomorrow or after tomorrow, or any other time that suits
 DAN: <i>She's already helping me a lot, I don't want to scare her off.</i>
 ELINE: “Well, we should look through some places first. After all, there's a lot of destinations we can go to, let's narrow it down tomorrow.” 
 DAN: “Deal. Where should we meet?” 
-<<back_shift BackgroundController 17>>   //Kitchen Dark (NIGHT SKY, STARS) screen
+<<back_shift BackgroundController 16>>   //Kitchen Light
 <<show_character CharacterController Eline 0>> //Eline neutral
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
@@ -463,6 +463,7 @@ DAN: <i>Okay, I can go back to hotel now.</i>
 DAN: <i>I need to read through the diary again and put bookmarks where Ashley wrote about Scotland.</i>
 DAN: <i>That will make it easier for us to read later, pick a route, and...</i>
 <<dialogue_delay>>
+<<show_character CharacterController Dan 3>> //Dan angry
 DAN: <i>Am I imagining things or is Eline talking to Max?</i>
 DAN: <i>But why?</i>
 DAN: <i>I thought they were enemies or... Something. They definitely have a history.</i>

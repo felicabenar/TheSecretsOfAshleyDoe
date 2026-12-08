@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: b0700dbd2e5fde8daa80217d2e641e4d
+guid: 261fa51bb369bcb42bad08e7fb1e83b2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6685834758159606166
-    second: BlackScreenPanel_0
+      213: 8049504480265382649
+    second: Eline_Angle_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,9 +46,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -96,11 +96,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BlackScreenPanel_0
+      name: Eline_Angle_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 691201b1a4bd8cc50800000000000000
-      internalID: 6685834758159606166
+      spriteID: 9fa222c3da595bf60800000000000000
+      internalID: 8049504480265382649
       vertices: []
       indices: 
       edges: []
@@ -125,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BlackScreenPanel_0: 6685834758159606166
+      Eline_Angle_0: 8049504480265382649
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
