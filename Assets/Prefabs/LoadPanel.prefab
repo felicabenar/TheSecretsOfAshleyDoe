@@ -74,7 +74,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -269,6 +269,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: MenuNavigation, Assembly-CSharp
+        m_MethodName: SelectFirst
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1082883282133670185
 GameObject:
   m_ObjectHideFlags: 0
@@ -379,6 +391,7 @@ GameObject:
   - component: {fileID: 3288198244205792861}
   - component: {fileID: 6493574902657971667}
   - component: {fileID: 1042979510490242594}
+  - component: {fileID: 7617983408013676062}
   m_Layer: 5
   m_Name: LoadPanel
   m_TagString: Untagged
@@ -477,6 +490,19 @@ MonoBehaviour:
   quitButton: {fileID: 0}
   confQuitButton: {fileID: 0}
   denyQuitButton: {fileID: 0}
+--- !u!114 &7617983408013676062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5936930011760968001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab4252eab2e708d4abf36ca07f827332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  firstSelected: {fileID: 477265402841532232}
 --- !u!1 &6756794974154638470
 GameObject:
   m_ObjectHideFlags: 0

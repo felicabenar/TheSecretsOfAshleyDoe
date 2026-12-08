@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7636519662491529420}
   - component: {fileID: 4212727713103412515}
   - component: {fileID: 4704246681274539547}
+  - component: {fileID: 4687161920045948372}
   m_Layer: 5
   m_Name: AboutPanel
   m_TagString: Untagged
@@ -110,6 +111,19 @@ MonoBehaviour:
   quitButton: {fileID: 0}
   confQuitButton: {fileID: 0}
   denyQuitButton: {fileID: 0}
+--- !u!114 &4687161920045948372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2172616278167712947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab4252eab2e708d4abf36ca07f827332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  firstSelected: {fileID: 5973135080500706470}
 --- !u!1 &2260352520846271248
 GameObject:
   m_ObjectHideFlags: 0
@@ -184,7 +198,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -509,6 +523,18 @@ MonoBehaviour:
       - m_Target: {fileID: 4704246681274539547}
         m_TargetAssemblyTypeName: UI, Assembly-CSharp
         m_MethodName: HidePanel
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: MenuNavigation, Assembly-CSharp
+        m_MethodName: SelectFirst
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
