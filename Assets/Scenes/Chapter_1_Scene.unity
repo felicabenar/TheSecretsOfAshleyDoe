@@ -1409,7 +1409,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -6586,6 +6586,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7681541907168634359, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -5443005674481152642, guid: e69c76b9ddbd3bd4eb88c8c8ff68f92e, type: 3}
     - target: {fileID: 8594736818859729210, guid: e48d072ba05cfff6f979eeccdcaa4bed, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -7174,6 +7178,8 @@ MonoBehaviour:
   - {fileID: 4431722120999716719, guid: d4504a8c74cba7fc089e308b56cbe64a, type: 3}
   - {fileID: 8094212890443761044, guid: 0da45853617f6d85ba69f3ff47b43cea, type: 3}
   - {fileID: -7332103859905943675, guid: 9e36401982231541eaeef8437578ee2c, type: 3}
+  - {fileID: 6658129990344583173, guid: 3ff1675d28edfa0458187d80707096c5, type: 3}
+  - {fileID: 21300000, guid: d117a13425c771c4b9136f3d0831a211, type: 3}
 --- !u!4 &682036795
 Transform:
   m_ObjectHideFlags: 0
@@ -10101,7 +10107,7 @@ MonoBehaviour:
   - {fileID: 2560480020707820960, guid: fdf3541f2d5f0655f9da4063051de2f6, type: 3}
   - {fileID: -2812719932326837469, guid: ce828045dc2939639b0b1cbc84f2fdd4, type: 3}
   - {fileID: -7332103859905943675, guid: 9e36401982231541eaeef8437578ee2c, type: 3}
-  - {fileID: -5616886929806676126, guid: 63ae913516396565cb6c228adc2d395c, type: 3}
+  - {fileID: 6658129990344583173, guid: 3ff1675d28edfa0458187d80707096c5, type: 3}
   - {fileID: 21300000, guid: 261fa51bb369bcb42bad08e7fb1e83b2, type: 3}
   - {fileID: 5002347634451151159, guid: 72aa1501dccaa4ccbb89c2a4dba465b3, type: 3}
   - {fileID: 0}
@@ -10482,12 +10488,14 @@ MonoBehaviour:
     audioSource: {fileID: 1408048968}
     activeBackgrounds:
     - {fileID: 21300000, guid: d117a13425c771c4b9136f3d0831a211, type: 3}
+    - {fileID: 6658129990344583173, guid: 3ff1675d28edfa0458187d80707096c5, type: 3}
     targetVolume: 0.4
   - audioName: People Talking
     audioSource: {fileID: 1033599159}
     activeBackgrounds:
     - {fileID: 7098454604846515474, guid: 560c9f06b7c145ea8a27d5361157b127, type: 3}
     - {fileID: 21300000, guid: d117a13425c771c4b9136f3d0831a211, type: 3}
+    - {fileID: 6658129990344583173, guid: 3ff1675d28edfa0458187d80707096c5, type: 3}
     targetVolume: 0.25
   - audioName: Rain
     audioSource: {fileID: 1066164541}
@@ -10495,11 +10503,16 @@ MonoBehaviour:
     - {fileID: -3258016518683451936, guid: 2897e60b5a1c4aa93b12f9e5f048fc7b, type: 3}
     - {fileID: 4103837540539746262, guid: fd96f4cd9e106f2dda3e4ba57d6aea3f, type: 3}
     - {fileID: 4500600226038746329, guid: 3e6eaf0907312c5e7a1998ca235ab1cd, type: 3}
+    - {fileID: 21300000, guid: 30b7abd0584ca4a40b581bc79b043bbd, type: 3}
+    - {fileID: -2812719932326837469, guid: ce828045dc2939639b0b1cbc84f2fdd4, type: 3}
+    - {fileID: 843939083347011673, guid: 75125885075da22f4b5faa436093bb08, type: 3}
+    - {fileID: 2560480020707820960, guid: fdf3541f2d5f0655f9da4063051de2f6, type: 3}
     targetVolume: 0.3
   - audioName: Music
     audioSource: {fileID: 64858282}
     activeBackgrounds:
     - {fileID: 21300000, guid: d117a13425c771c4b9136f3d0831a211, type: 3}
+    - {fileID: 6658129990344583173, guid: 3ff1675d28edfa0458187d80707096c5, type: 3}
     targetVolume: 0.15
   fadeDuration: 1.5
 --- !u!4 &1787266831
@@ -10912,7 +10925,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 55582143158522339, guid: bd915fd064866864a90c5fa88102b82c, type: 3}
+  m_Sprite: {fileID: -5443005674481152642, guid: e69c76b9ddbd3bd4eb88c8c8ff68f92e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

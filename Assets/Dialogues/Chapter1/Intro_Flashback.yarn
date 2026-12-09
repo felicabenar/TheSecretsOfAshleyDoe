@@ -88,6 +88,7 @@ DAN: But maybe she didn't mention them much because they didn't leave her stunne
 <<back_shift BackgroundController 10>>   //Glasgow street screen
 DAN: And now that I'm at the end of the list, I finally came to Scotland.
 DAN: I don't even know where to start, since she loves it here the most. Half of her diary is about Scotland alone and all the road trips she took even before we met. I guess she truly fell in love with it.
+<<flicker_background BackgroundController 0.1 0.1>>
 <<show_character CharacterController Dan 0>> //Dan neutral
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: I landed in Glasgow and booked a hotel, but I probably need to start looking for an apartment instead. I'm here for a long time, and I still haven't figured where do I rent a car.
@@ -225,6 +226,7 @@ MAX: “Only seems.”
 //MAX turns to ELINE
 //<<focus_character CharacterController Eline>>  //highlight ELINE to show MAX talking to her
 MAX: “Eline, a wee word, <i>now.</i>” 
+<<show_character CharacterController Eline 0>> //Eline neutral
 <<show_character CharacterController Dan 2>> //Dan amused
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Ha-ha. Sounds really serious.” 
@@ -235,9 +237,9 @@ DAN: <i>Fuck, it's actually serious. That was a stupid joke.</i>
 <<back_shift BackgroundController 22>>   //Kitchen Fridge Eline && Max fighting screen
 //two NPC strangers come in the kitchen && block the view of MAX && ELINE, but it's still visible that he holds her angrily by arm
 ELINE: “…The fuck do you… I don't //"What the fuck do you want from me. I don't want to know you, nor do I want to talk to you"
-<<show_character CharacterController Dan 0>> //Dan neutral
+//<<show_character CharacterController Dan 0>> //Dan neutral
 DAN: <i>Crap, I can barely hear anything behind this noise.</i>
-<<hide_character CharacterController Dan>> //hide Dan
+//<<hide_character CharacterController Dan>> //hide Dan
 <<flicker_background BackgroundController 1 0.1>>
 ELINE: "...your mind?.. I will tell... everything you..." //"Are you out of your mind? I will tell him absolutely everything you did, let's see how he takes it"
 MAX: "<b>NO!</b> Don't ye <i>fucking</i> dare..." //"NO! Don't you fucking dare to say a word about everything that happened. It was in the past"
@@ -336,9 +338,11 @@ DAN: “Exactly.”
 ELINE: “Tell me more, maybe I could help you.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “How?” 
+<<show_character CharacterController Eline 1>> //Eline amused
 <<focus_character CharacterController Eline>>  //highlight ELINE talking
 ELINE: “Well, first: I lived here for a long time."
 ELINE: "Second: I love road trips, and I can guide you through any of them, just name it.” 
+<<show_character CharacterController Eline 0>> //Eline neutral
 ELINE: "And lastly, having a company is always nice."
 <<show_character CharacterController Dan 2>> //Dan amused
 <<focus_character CharacterController Dan>>  //highlight DAN talking
