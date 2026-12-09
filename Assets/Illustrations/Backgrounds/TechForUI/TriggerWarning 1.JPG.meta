@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: fd92185f402a645bbbc2701d03d3ecf4
+guid: 6c1c737d3b28f0347864308610c7cd52
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -9148989445452124148
-    second: TriggerWarning_0
+      213: 2999172626868429935
+    second: TriggerWarning 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -87,6 +87,19 @@ TextureImporter:
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
+    textureFormat: 10
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
@@ -100,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TriggerWarning_0
+      name: TriggerWarning 1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c003702a292480180800000000000000
-      internalID: -9148989445452124148
+      spriteID: f6461942d933f9920800000000000000
+      internalID: 2999172626868429935
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      TriggerWarning_0: -9148989445452124148
+      TriggerWarning 1_0: 2999172626868429935
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

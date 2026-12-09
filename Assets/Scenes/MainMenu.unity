@@ -237,6 +237,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 592688826}
+  - component: {fileID: 592688827}
   m_Layer: 0
   m_Name: Audio
   m_TagString: Untagged
@@ -261,6 +262,19 @@ Transform:
   - {fileID: 1135796510}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &592688827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 592688825}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97c36cb25b146ce43b76f398684c40df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mainMixer: {fileID: 24100000, guid: 7eb971e471403bf969c7beccb5f8a82c, type: 2}
 --- !u!1 &810816340
 GameObject:
   m_ObjectHideFlags: 0

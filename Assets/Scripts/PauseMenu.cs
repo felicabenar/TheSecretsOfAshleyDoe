@@ -5,7 +5,7 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using Yarn.Unity;
 
-//PAUSE CODE FROM Y3 INDUSTRY PROJECT +++ YARNSPINNER CODE FROM DOCUMENTATION AND CHAT GPT
+//PAUSE CODE FROM Y3 INDUSTRY PROJECT +++ YARNSPINNER CODE FROM DOCUMENTATION AND CHAT GPT 6.2
 
 [DefaultExecutionOrder(-10000)]  //execute 'press esc' before yarnspinner executes it
 public class PauseMenu : MonoBehaviour

@@ -14,6 +14,20 @@ AudioMixerEffectController:
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
   m_Bypass: 0
+--- !u!244 &-2353878606216162048
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 903bba6fb7f275048b40007a66e65116
+  m_EffectName: Attenuation
+  m_MixLevel: d93a50589371bc9468264d0d41199231
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!244 &-161830290499814477
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -44,6 +58,8 @@ AudioMixerController:
   m_EnableSuspend: 1
   m_UpdateMode: 0
   m_ExposedParameters:
+  - guid: 1a12290f507dac040aac833d5b7eb071
+    name: AmbienceVolume
   - guid: a4bbe70f69dc0bae8b433fc97b373961
     name: MusicVolume
   - guid: 2a0e294e6a3cdce6e9a9a9499e238e76
@@ -53,6 +69,7 @@ AudioMixerController:
     - 1189dd4b800834b1c9825ad2929c18f9
     - 82614942f64c7f4a9a99cf29fa6cfd47
     - 8a6a5f46c7a068ab8993163ff53cb9d2
+    - 8ad34658fbb36f447b61d31765e9b53c
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -68,6 +85,7 @@ AudioMixerGroupController:
   m_Children:
   - {fileID: 3663058150170426066}
   - {fileID: 5618150435512969579}
+  - {fileID: 6577304770877579601}
   m_Volume: 8d7d4c7c8ec4080ccaf7764c8ce2e355
   m_Pitch: 0a945a4b0d4b08673bd37e9896a0b0d2
   m_Send: 00000000000000000000000000000000
@@ -100,7 +118,8 @@ AudioMixerSnapshotController:
   m_Name: Snapshot
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: a8ab045ea3a1e528685fdc8ef4c42a81
-  m_FloatValues: {}
+  m_FloatValues:
+    1a12290f507dac040aac833d5b7eb071: -40.2
   m_TransitionOverrides: {}
 --- !u!243 &3663058150170426066
 AudioMixerGroupController:
@@ -136,6 +155,25 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: -3707829813513492576}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!243 &6577304770877579601
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ambience
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 8ad34658fbb36f447b61d31765e9b53c
+  m_Children: []
+  m_Volume: 1a12290f507dac040aac833d5b7eb071
+  m_Pitch: 7d83fe772c91f4c4089c62048d63563c
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -2353878606216162048}
   m_UserColorIndex: 0
   m_Mute: 0
   m_Solo: 0

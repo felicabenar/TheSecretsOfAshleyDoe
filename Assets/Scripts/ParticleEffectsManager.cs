@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-//THIS CODE WAS FULLY GENERATED USING CHAT GPT
+//THIS CODE WAS FULLY GENERATED USING CHAT GPT 6.2
 
 public class ParticleEffectsManager : MonoBehaviour
 {
