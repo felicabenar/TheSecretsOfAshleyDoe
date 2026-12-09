@@ -43,6 +43,7 @@ public class PauseMenu : MonoBehaviour
     }
     public void Pause()
     {
+        AudioListener.pause = true;
         Time.timeScale = 0f;
         isPaused = true;
         pauseMenu.SetActive(true);
@@ -55,6 +56,7 @@ public class PauseMenu : MonoBehaviour
 
     public void Resume()
     {
+        AudioListener.pause = false;
         Time.timeScale = 1f;
         isPaused = false;
         pauseMenu.SetActive(false);
