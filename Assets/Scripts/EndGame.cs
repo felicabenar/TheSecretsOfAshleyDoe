@@ -4,6 +4,8 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using Yarn.Unity;
 
+//THIS CODE WAS FULLY GENERATED USING CHAT GPT 6.2
+
 public class EndGame : MonoBehaviour
 {
     [Header("Yarn Spinner")]

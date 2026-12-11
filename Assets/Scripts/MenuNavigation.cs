@@ -3,6 +3,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
+//THIS CODE WAS FULLY GENERATED USING CHAT GPT 6.2
+
 public class MenuNavigation : MonoBehaviour
 {
     [Header("Default Selection")]
