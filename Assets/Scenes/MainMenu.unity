@@ -4003,6 +4003,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AboutPanel
       objectReference: {fileID: 0}
+    - target: {fileID: 2172616278167712947, guid: 1518c64be00d8b6349ea359fe967f753, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5796958613041195502, guid: 1518c64be00d8b6349ea359fe967f753, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
