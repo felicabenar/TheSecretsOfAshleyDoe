@@ -134,11 +134,11 @@ MAX: “Hey lad, haven't seen ye before. Enjoying the party?”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Hey, yeah I guess.” 
 <<focus_character CharacterController Max>>  //highlight MAX talking
-MAX: “Ye guess? Sounds like a nae to me. 
+MAX: “Ye guess? Sounds like a nae to me.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: <i>Of course I guess, I've just came in man...</i>
 <<focus_character CharacterController Max>>  //highlight MAX talking
-MAX: Who invited ye?” 
+MAX: “Who invited ye?” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “Um, the homeowner? He came up to me on the street, started talking and then invited to some party.” 
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -158,7 +158,7 @@ MAX: “No way! Well, ye made yourself a pal then. I'm Max.”
 <<focus_character CharacterController Dan>>  //highlight DAN talking
 DAN: “I'm Dan, nice to meet you.” 
 <<focus_character CharacterController Max>>  //highlight MAX talking
-MAX: Awright, ye can always find me around, aye. I'm not leaving any time soon, just chatting around."
+MAX: “Awright, ye can always find me around, aye. I'm not leaving any time soon, just chatting around."
 MAX: "Oi, before I forget, dinnae enter the bedroom. Chris is probably greened out in there right now. Enjoy the party aye!” 
 <<hide_character CharacterController Max>> //hide Max
 <<focus_character CharacterController Dan>>  //highlight DAN talking
@@ -236,7 +236,7 @@ DAN: <i>Fuck, it's actually serious. That was a stupid joke.</i>
 <<hide_all_characters CharacterController true>> //hide ALL
 <<back_shift BackgroundController 22>>   //Kitchen Fridge Eline && Max fighting screen
 //two NPC strangers come in the kitchen && block the view of MAX && ELINE, but it's still visible that he holds her angrily by arm
-ELINE: “…The fuck do you… I don't //"What the fuck do you want from me. I don't want to know you, nor do I want to talk to you"
+ELINE: “…The fuck do you… I don't...”  //"What the fuck do you want from me. I don't want to know you, nor do I want to talk to you"
 //<<show_character CharacterController Dan 0>> //Dan neutral
 DAN: <i>Crap, I can barely hear anything behind this noise.</i>
 //<<hide_character CharacterController Dan>> //hide Dan
